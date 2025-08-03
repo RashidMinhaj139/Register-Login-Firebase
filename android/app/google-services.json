@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "816479554393",
+    "project_id": "rashid-first-firebase",
+    "storage_bucket": "rashid-first-firebase.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:816479554393:android:5a74673d89509c56915a48",
+        "android_client_info": {
+          "package_name": "com.example.class_24_first_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5mLg4DGAIFNqEXYNNRCkx7neqTcaZqjc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
